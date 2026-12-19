@@ -1,0 +1,33 @@
+{
+    "id": "infiniteplusmc",
+    "name": "InfinitePlus Network",
+    "store": "https://tienda.infiniteplusmc.xyz",
+    "description": "Survival and more gamemodes in recent versions.",
+    "addresses": [
+        "play.infiniteplusmc.xyz"
+    ],
+    "primaryAddress": "play.infiniteplusmc.xyz",
+    "primaryColor": "#67b3f2",
+    "secondaryColor": "#91caff",
+    "minecraftVersions": [
+        "1.16.*",
+        "1.17.*",
+        "1.18.*",
+        "1.19.*",
+        "1.20.*",
+        "1.21.*"
+        "26.*"
+    ],
+    "primaryMinecraftVersion": "1.21.11",
+    "crossplay": true,
+    "primaryRegion": "EU",
+    "regions": [
+        "EU"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "socials": {
+        "discord": "https://discord.infiniteplusmc.xyz"
+    }
+}
